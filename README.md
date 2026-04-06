@@ -1,2 +1,15 @@
 # litiGator
-A personal litigation management application with AI integration and case law hallucination prevention to streamline your federal case workload.
+
+Federal litigation management app for solo and small-firm use.
+
+## Stack
+- Next.js
+- TypeScript
+- NestJS
+- PostgreSQL
+- Redis
+- MinIO
+
+## Status
+Initial environment and infrastructure setup in progress.
+EOF
